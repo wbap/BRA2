@@ -37,3 +37,4 @@
 - [BRA data: Error code List (Master) (Google Sheets)](https://docs.google.com/spreadsheets/d/1mCQOmjBRIx-k12a2x8uV3aSKKZ5dDW0na4bVnZtAzhM/edit?usp=drive_link)
 #### Main changes
 - 自動審査エラーコードの追加
+  - **TODO:** Motif ID のチェック
